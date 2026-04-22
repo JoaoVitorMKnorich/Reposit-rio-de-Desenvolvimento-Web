@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vendas de TVs</title>
+    <meta name="description" content="Loja online de TVs e acessórios com os melhores preços." />
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body class="page-category-tvs">
+    <header>Vendas de TVs e acessórios online.</header>
+    <main>
+    <h1>Categoria de produtos</h1>
+    <h2>TVs</h2>
+    <table class="tabela">
+        <caption>Lista de TVs disponíveis com preços e parcelamentos disponíveis.
+            
+         <thead>
+        <tr>
+            <th scope="col">Marca</th>
+            <th scope="col">Imagem</th>
+            <th scope="col">Preço</th>
+            <th scope="col">Parcelamento</th>
+            <th scope="col">Efetue a compra</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Samsung</td>
+            <td>
+               <picture>
+                      <!-- WebP (mais leve) -->
+                      <source srcset="https://images.samsung.com/is/image/samsung/p6pim/br/un50du8000gxzd/gallery/br-uhd-4k-tv-un50du8000gxzd-r-perspective-gray-541250617?$Q90_1248_936_F_PNG$_" type="image/webp">
+
+                      <!-- Responsivo -->
+                      <source srcset="
+                      https://images.samsung.com/is/image/samsung/p6pim/br/un50du8000gxzd/gallery/br-uhd-4k-tv-un50du8000gxzd-r-perspective-gray-541250617?$Q90_1248_936_F_PNG$_ 480w,
+                      https://images.samsung.com/is/image/samsung/p6pim/br/un50du8000gxzd/gallery/br-uhd-4k-tv-un50du8000gxzd-r-perspective-gray-541250617?$Q90_1248_936_F_PNG$_ 768w,
+                      https://images.samsung.com/is/image/samsung/p6pim/br/un50du8000gxzd/gallery/br-uhd-4k-tv-un50du8000gxzd-r-perspective-gray-541250617?$Q90_1248_936_F_PNG$_ 1200w"
+                      sizes="(max-width: 600px) 100vw, 420px"
+                      type="image/jpeg">
+
+                      <!-- Fallback -->
+                      <img 
+                      src="https://images.samsung.com/is/image/samsung/p6pim/br/un50du8000gxzd/gallery/br-uhd-4k-tv-un50du8000gxzd-r-perspective-gray-541250617?$Q90_1248_936_F_PNG$_"
+                      alt="TV Samsung 50 polegadas"
+                      width="420"
+                      loading="lazy"
+                      decoding="async">
+               </picture>
+            </td>
+            <td>R$ 3.379,00</td>
+            <td>Não informado</td>
+            <td>
+            <a href="https://www.samsung.com/br/tvs/uhd-4k-tv/du8000-50-inch-crystal-uhd-4k-tizen-os-smart-tv-un50du8000gxzd/" target="_blank">
+            Compre aqui
+            </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>LG</td>
+            <td>
+               <picture>
+                      <!-- WebP -->
+                      <source srcset="https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg" type="image/webp">
+
+                      <!-- Responsivo -->
+                      <source srcset="
+                      https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg 480w,
+                      https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg 768w,
+                      https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg 1200w"
+                      sizes="(max-width: 600px) 100vw, 420px"
+                      type="image/jpeg">
+
+                      <!-- Fallback -->
+                      <img 
+                      src="https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg"
+                      alt="TV LG 55 polegadas"
+                      width="420"
+                      loading="lazy"
+                      decoding="async">
+              </picture>
+           </td>
+           <td>R$ 2.659,05</td>
+           <td>12x de R$ 233,25</td>
+           <td>
+           <a href="https://www.amazon.com.br/LG-Processador-Upscaling-Integrado-Controle/dp/B0F5X39JQ1" target="_blank">
+           Compre aqui
+           </a>
+           </td>
+        </tr>
+    </tbody>
+    </table>
+
+<form id="formTV">
+    <fieldset>
+        <legend>Solicitação do Modelo de TV</legend>
+
+        <!-- Nome -->
+         <label for="Nome">Nome:</label>
+         <input type="text" id:Nome name="Nome" placeholder="Ex:João Vitor" autocomplete="name" required />
+
+        <!-- E-mail -->
+         <label for="E-mail">E-Mail:</label>
+         <input type="text" id:E-Mail name="E-Mail" placeholder="Ex:joaovtr@gmail.com" autocomplete="E-Mail" required />
+
+        <!-- Modelo -->
+         <label for="Modelo">Modelo:</label>
+         <input type="text" id:Modelo name="Modelo" placeholder="Samsung ou LG" autocomplete="E-Modelo" required />
+
+        <datalist id="formmodeloTV">
+            <option value="1">Samsung</option>
+            <option value="2">LG</option>
+        </datalist>
+        
+        <!-- Botões -->
+         <button type="submit">Enviar formulário</button>
+         <button type="reset">Limpar formulário</button>
+
+    </fieldset>
+</form>
+
+<h3>Dúvidas frequentes abaixo:</h3> 
+
+<details>
+    <summary>Como posso fazer a compra de algum modelo?</summary>
+    <p>
+        Você pode realizar a compra de algum modelo disponível através do link disponibilizado.
+    </p>
+</details>
+<details>
+    <summary>Como posso solicitar alguma tv que não está no catálogo?</summary>
+    <p>
+        Preenchendo o formulário, informando o modelo de televisão desejado.
+    </p>
+</details>
+</main>
+<footer>
+    <small>Todos os direitos reservados.</small>
+</footer>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+h1{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+p::first-letter{
+    text-transform: uppercase;
+}
+a:hover{
+    text-decoration: none;
+}
+
+h1,
+h2,
+h4,
+h5,
+a {
+    text-align: center;
+}
+
+a{
+    display: block;
+    margin-bottom: 30px;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela caption {
+    line-height: 30px;
+}
+
+.tabela {
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+details {
+    font-size: 20px;
+    margin-bottom: 25px;
+
+}
+
+.banner {
+    background-image: url("https://png.pngtree.com/background/20211215/original/pngtree-abstract-light-blue-background-picture-image_1459673.jpg");
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#hide {
+    display: none;
+}
+
+#hide {
+    text-align: center;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+body {
+    padding: 20px;
+    margin: 20px;
+}
+
+a:hover {
+    opacity: 0.5;
+}
+
+.page-products main,
+.page-products p {
+    text-align: center;
+    font-size: 25px;
+}
+
+small {
+    font-size: 16px;
+}
+
+ul {
+    list-style: none;
+}
+
+header {
+    font-size: 17px;
+}
+

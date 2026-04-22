@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vendas de Acessórios</title>
+    <meta name="description" content="Loja online de TVs e acessórios com os melhores preços." />
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body class="page-category-acessories">
+    <header>Vendas de TVs e acessórios online.</header>
+    <main>
+    <h1>Categoria de produtos</h1>
+    <h2>Acessórios</h2>
+    <table class="tabela">
+        <caption>Lista de acessórios disponíveis com preços e parcelamentos disponíveis.
+            
+         <thead>
+        <tr>
+            <th scope="col">Marca</th>
+            <th scope="col">Imagem</th>
+            <th scope="col">Preço</th>
+            <th scope="col">Parcelamento</th>
+            <th scope="col">Efetue a compra</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Vesa</td>
+            <td>
+               <picture>
+                      <!-- WebP (mais leve) -->
+                      <source srcset="https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/scpyljlp/file.png" type="image/webp">
+
+                      <!-- Responsivo -->
+                      <source srcset="
+                      https://cdn.shoppub.io/cdn-cgi/image/w=259,h=300,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/scpyljlp/file.png 259w,
+                      https://cdn.shoppub.io/cdn-cgi/image/w=600,h=600,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/scpyljlp/file.png 600w,
+                      https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/scpyljlp/file.png 1000w"
+                      sizes="(max-width: 600px) 100vw, 420px"
+                      type="image/jpeg">
+
+                      <!-- Fallback -->
+                      <img 
+                      src="https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/oficinadosbits/media/uploads/produtos/foto/scpyljlp/file.png"
+                      alt="Imagem de suporte para TV."
+                      width="259"
+                      loading="lazy"
+                      decoding="async">
+               </picture>
+            </td>
+            <td>R$749,99</td>
+            <td>12x R$69,44 sem juros</td>
+            <td>
+            <a href="https://www.oficinadosbits.com.br/produto/suporte-pedestal-para-tv-monitor-de-32-a-75-suporta-ate-50kg-vesa-elg-a06v6-s-preto/" target="_blank">
+            Compre aqui
+            </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>JBL</td>
+            <td>
+               <picture>
+                      <!-- WebP -->
+                      <source srcset="https://m.media-amazon.com/images/I/51rDbX0su5L._AC_SX679_.jpg" type="image/webp">
+
+                      <!-- Responsivo -->
+                      <source srcset="
+                      https://m.media-amazon.com/images/I/51rDbX0su5L._AC_SX679_.jpg 480w,
+                      https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg 768w,
+                      https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg 1200w"
+                      sizes="(max-width: 600px) 100vw, 420px"
+                      type="image/jpeg">
+
+                      <!-- Fallback -->
+                      <img 
+                      src="https://m.media-amazon.com/images/I/61RGkr3wqEL._AC_SX679_.jpg"
+                      alt="Sistema home theater, JBL, Soundbar."
+                      width="420"
+                      loading="lazy"
+                      decoding="async">
+              </picture>
+           </td>
+           <td>De: R$1.469,00 por R$929,00</td>
+           <td>Em até 12x R$ 77,49 sem juros</td>
+           <td>
+           <a href="https://www.amazon.com.br/JBL-Soundbar-Bluetooth-Cinema-Subwoofer/dp/B0CT922NH7/ref=asc_df_B0CT922NH7?mcid=cc24f636682d3c438382ed4296c54e74&tag=googleshopp00-20&linkCode=df0&hvadid=709964503106&hvpos=&hvnetw=g&hvrand=8306499276283795618&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9102348&hvtargid=pla-2287141423132&psc=1&hvocijid=8306499276283795618-B0CT922NH7-&hvexpln=0&language=pt_BR" target="_blank">
+           Compre aqui
+           </a>
+           </td>
+        </tr>
+    </tbody>
+    </table>
+
+<form id="formmodacessorio">
+    <fieldset>
+        <legend>Solicitação de Acessório de TV</legend>
+
+        <!-- Nome -->
+         <label for="Nome">Nome:</label>
+         <input type="text" id:Nome name="Nome" placeholder="Ex:João Vitor" autocomplete="name" required />
+
+        <!-- E-mail -->
+         <label for="E-mail">E-Mail:</label>
+         <input type="text" id:E-Mail name="E-Mail" placeholder="Ex:joaovtr@gmail.com" autocomplete="E-Mail" required />
+
+        <!-- Modelo -->
+         <label for="Acessório">Modelo:</label>
+         <input type="text" id:Modelo name="Modelo" placeholder="Vesa ou JBL" autocomplete="E-Modelo" required />
+
+        <datalist id="formacessorio">
+            <option value="1">Vesa</option>
+            <option value="2">JBL</option>
+        </datalist>
+        
+        <!-- Botões -->
+         <button type="submit">Enviar formulário</button>
+         <button type="reset">Limpar formulário</button>
+
+    </fieldset>
+</form>
+
+<h3>Dúvidas frequentes abaixo:</h3> 
+
+<details>
+    <summary>Como posso fazer a compra de algum modelo?</summary>
+    <p>
+        Você pode realizar a compra de algum modelo disponível através do link disponibilizado.
+    </p>
+</details>
+<details>
+    <summary>Como posso solicitar algum acessório que não está no catálogo?</summary>
+    <p>
+        Preenchendo o formulário, informando o acessório de televisão desejado.
+    </p>
+</details>
+</main>
+<footer>
+    <small>Todos os direitos reservados.</small>
+</footer>
+</body>
+
+</html>
